@@ -1,43 +1,29 @@
 <h1 align="center">
-  <b>Welcome!! 👋 </b>
+  <b>Hi, I'm Luiz Morato 👋</b>
 </h1>
-  
-</br>
 
-<img src="https://i.pinimg.com/originals/06/60/ef/0660efe82fa3da42ed56eef013171835.gif" min-width="200px" max-width="400px" width="300px" align="right" alt="gif">
+<img src="https://i.pinimg.com/originals/06/60/ef/0660efe82fa3da42ed56eef013171835.gif" width="300px" align="right" alt="gif">
 
-<p align="left"> 
-  Hi, i'm Luiz Morato. I'm brazilian and Software Developer.
+19-year-old Systems Development Technician from São Paulo, Brazil 🇧🇷, driven by engineering, research, and technological innovation.
 
-<p align="left">
-  🌐👨🏻‍💻 Skills:
-  <p align="left"> 
-   
-- Languages i'm learning:  
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,py,js" />
-  </a>
-  
-- Other technologies i'm learning:
-  
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,flask,django,mysql" />
-  </a>
-   
-<p align="left"> 
-    In my free time, I like to study programming and getting my hands dirty programming various projects.  
-</p>
+## 🚢 Hidrovias do Brasil
 
-<div align="center">
-  
-  <img height="250em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizMorato&layout=compact&langs_count=7&theme=dracula"/>
+I'm an apprentice at **[Hidrovias do Brasil](https://www.hbsa.com.br/)**, one of the largest waterway logistics companies in the country. Being part of an operation this size, where logistics, efficiency, and sustainability meet, has shown me how much impact technology and innovation can have on real-world problems.
 
-</div>
+## 🔬 What drives me
 
-<p align="left">
-    😁 Check out more posts! Send me a message ;)
-  <p>
-    <a href="mailto:contatoluizmorato@outlook.com">
-      <img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email Badge"></a>
-   </p>
-</p>  
+- **Engineering and innovation:** applying programming and math to build efficient solutions
+- **Research:** I've co-authored scientific papers on environment and technology
+- **Building things:** projects with embedded systems, apps, and web systems
+- **Competing:** recognized in technology olympiads and hackathons, including FETEPS and OBT (Brazilian Technology Olympiad)
+
+## 🎓 Education
+
+Technical High School in Systems Development, ETEC Taboão da Serra (São Paulo).
+
+## 📫 Let's connect
+
+<a href="https://www.linkedin.com/in/luiluimorato">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"></a>
+<a href="mailto:contatoluizmorato@outlook.com">
+  <img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email Badge"></a>
